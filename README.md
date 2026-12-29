@@ -1,5 +1,32 @@
 # Awesome CS Courses [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 
+**English** | [Italiano](README.it.md)
+
+## About this repository
+
+This is a fork of [prakhar1989/awesome-courses](https://github.com/prakhar1989/awesome-courses), a list of university computer science courses whose material (lecture videos, notes, assignments, readings, exams) is available online for free. The list is maintained by Prakhar Srivastav (281 of 533 commits) with many contributors; the fork stops at the upstream commit of 2019-01-16 and adds nothing of its own apart from this section.
+
+The repository contains only `README.md` (the list, over 230 KB), `CONTRIBUTING.md` and `.gitignore`. There is no license file.
+
+The list describes 212 courses in ten categories:
+
+| Category | Courses |
+| --- | --- |
+| Systems | 36 |
+| Programming Languages / Compilers | 29 |
+| Algorithms | 23 |
+| CS Theory | 13 |
+| Introduction to CS | 23 |
+| Machine Learning | 29 |
+| Security | 12 |
+| Artificial Intelligence | 4 |
+| Computer Graphics | 9 |
+| Misc | 34 |
+
+Each entry gives the course code and title, the university, a paragraph describing the course and, below it, the links to the material. Four icons, explained in the Legend, mark what a course offers: lecture videos, lecture notes, assignments/labs, readings.
+
+---
+
 
 Introduction
 ------------
