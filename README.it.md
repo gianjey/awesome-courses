@@ -25,4 +25,8 @@ La lista descrive 212 corsi in dieci categorie:
 
 Ogni voce riporta sigla e titolo del corso, l'università, un paragrafo che descrive il corso e, sotto, i link al materiale. Quattro icone, spiegate nella Legend, indicano che cosa offre un corso: video delle lezioni, appunti, esercitazioni/laboratori, letture.
 
+### Verifica dei link
+
+Tutti i link nei file Markdown di questo repository sono stati provati automaticamente il 30 dicembre 2026: 656 indirizzi distinti, di cui 450 hanno risposto correttamente, 113 non rispondevano più (pagina non trovata o dominio che non esiste più, provati due volte) e 93 non sono verificabili in automatico (il sito rifiuta le richieste automatiche, chiede un accesso o non ha risposto). Per 44 dei link che non rispondevano è stato trovato il nuovo indirizzo della stessa risorsa, verificato e messo al posto del vecchio, con la nota «link updated on 30 December 2026». Gli altri 69 sono segnalati nel testo, subito dopo il link, come non più validi, con la data e, dove esiste, un link alla copia conservata da Internet Archive (59 su 69). Non è stato tolto nulla e gli altri link sono rimasti come erano. Sono stati corretti tre link con un errore di sintassi (uno spazio tra testo e indirizzo, un indirizzo mancante).
+
 Il README originale, in inglese, è in [README.md](README.md) subito dopo questa sezione; qui non è tradotto.
